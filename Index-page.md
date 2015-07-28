@@ -21,8 +21,8 @@
 20. What if I still have some questions or there are some uncertainties for me? - Ask teammates or answer the question in the simplest possible way. This would keep solution as simple as possible.
 
 # Sequence of operations (app logic):
-1. get input:
-1.1 get source operator preferences: mts, kyivstar, life; - percentage; sum of the criteria values should be 100%
+1. Get input:
+    1.1 get source operator preferences: mts, kyivstar, life; - percentage; sum of the criteria values should be 100%
 1.2 get target operator preferences: mts, kyivstar, life; - percentage; sum of the criteria values should be 100%
 1.3 get target usage preferences: data, sms, calls, international calls? - percentage; sum of the criteria values should be 100%
 1.4 get money preferences: what is monthly limit for you (slider) - integer, "0" by default, this means "no limit"
