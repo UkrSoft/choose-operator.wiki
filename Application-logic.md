@@ -2,8 +2,11 @@
 1. Get input:
 
     1.1 get source operator preferences: mts, kyivstar, life; - percentage; sum of the criteria values should be 100%
+
     1.2 get target operator preferences: mts, kyivstar, life; - percentage; sum of the criteria values should be 100%
+
     1.3 get target usage preferences: data, sms, calls, international calls? - percentage; sum of the criteria values should be 100%
+
     1.4 get money preferences: what is monthly limit for you (slider) - integer, "0" by default, this means "no limit"
 2. make calculations:
 2.1 this would be just one multi-table join SQL query
