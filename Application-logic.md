@@ -1,5 +1,6 @@
 # Sequence of operations (app logic):
 1. Get input:
+
     1.1 get source operator preferences: mts, kyivstar, life; - percentage; sum of the criteria values should be 100%
     1.2 get target operator preferences: mts, kyivstar, life; - percentage; sum of the criteria values should be 100%
     1.3 get target usage preferences: data, sms, calls, international calls? - percentage; sum of the criteria values should be 100%
