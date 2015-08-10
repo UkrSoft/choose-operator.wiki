@@ -1,6 +1,6 @@
 Our application is aimed to help people choose best mobile operator for their needs.
 
-This application uses following (in order which they are supposed to get installed)
+What is used? (In order of installation)
 
 **App language**:
 * Python - 3.4.3 - https://www.python.org/downloads/
