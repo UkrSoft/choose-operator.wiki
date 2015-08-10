@@ -26,13 +26,10 @@ What is used? (In order of installation)
 
 **Python modules**:
 * Django - 1.8.2 - https://www.djangoproject.com/download/
-* easy-install
-1. start powershell
-2. Run following command: 
-(Invoke-WebRequest https://bootstrap.pypa.io/ez_setup.py).Content | python -
-Documentation: https://pypi.python.org/pypi/setuptools
 * MySQLClient - 1.3.6 - https://pypi.python.org/pypi/mysqlclient
+* easy_install - 18.1 - https://pypi.python.org/pypi/setuptools
+    To install start PowerShell and type `(Invoke-WebRequest https://bootstrap.pypa.io/ez_setup.py).Content | python -`
 
 **Django modules**:
-* admin-tools
-python -m easy_install -Z django-admin-tools
+* admin-tools - 0.6.0 - https://django-admin-tools.readthedocs.org/en/latest/installation.html
+    To install start cmd and type `python -m easy_install -Z django-admin-tools`
