@@ -1,0 +1,2 @@
+![](https://github.com/UkrSoft/choose-operator-docs/blob/master/Design/User%20page%20design.png)
+source code is [here](https://github.com/UkrSoft/choose-operator-docs/blob/master/Design/User%20page%20design.bmml).
