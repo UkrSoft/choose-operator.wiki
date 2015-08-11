@@ -19,15 +19,15 @@
 
     2.4 select list of packages which are most valuable:
 
-        2.4.1 each package has features. Each feature should have "how good" value assigned
+       2.4.1 each package has features. Each feature should have "how good" value assigned
 
-        2.4.2 this assigned value will be multiplied on target %
+       2.4.2 this assigned value will be multiplied on target %
 
     2.5 all package criteria resulting values should be summarized
 
-        2.5.1 packages should be sorted by this resulting sum
+       2.5.1 packages should be sorted by this resulting sum
 
-        2.5.2 results should be represented as list of rows - 1 row for the separate package to output
+       2.5.2 results should be represented as list of rows - 1 row for the separate package to output
 
 3. output data:
 
