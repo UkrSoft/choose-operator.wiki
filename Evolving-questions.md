@@ -1,4 +1,3 @@
-# Questions:
 1. What if some input criteria doesn't have any % calculated for some reason? - Just ignore them during calculation.
 2. What are limitations for % value calculated? - Byte, from 0% to 100%. THe bigger value - more valuable it is.
 3. In what way "how good" value will be assigned to each feature? - Manually through admin panel. This should be a separate field.
