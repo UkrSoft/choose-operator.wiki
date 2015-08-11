@@ -28,8 +28,9 @@ What is used? (In order of installation)
 * Django - 1.8.2 - https://www.djangoproject.com/download/
 * MySQLClient - 1.3.6 - https://pypi.python.org/pypi/mysqlclient
 * easy_install - 18.1 - https://pypi.python.org/pypi/setuptools
-    To install start PowerShell and type `(Invoke-WebRequest https://bootstrap.pypa.io/ez_setup.py).Content | python -`
+    To install start PowerShell and type following `(Invoke-WebRequest https://bootstrap.pypa.io/ez_setup.py).Content | python -`
 
 **Django modules**:
 * admin-tools - 0.6.0 - https://django-admin-tools.readthedocs.org/en/latest/installation.html
-    To install start cmd and type `python -m easy_install -Z django-admin-tools`
+    To install start cmd and type following
+    `python -m easy_install -Z django-admin-tools`
