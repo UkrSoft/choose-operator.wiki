@@ -1,1 +1,3 @@
-Welcome to the choose-operator wiki!
+Welcome to our wiki page!
+
+To start exploring please choose from any of the available categories.
