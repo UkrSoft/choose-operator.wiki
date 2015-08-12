@@ -12,11 +12,11 @@
 ***
 
 <h3>Implementation:</h3>
-* Logic:
+* **Logic**:
  * [Implement data selection logic based on information described at wiki page](https://github.com/UkrSoft/choose-operator/issues/8) #8
  * [Implement data outputting logic](https://github.com/UkrSoft/choose-operator/issues/14) #14
 
-* Database:
+* **Database**:
  * [Write SQL query for packages selection](https://github.com/UkrSoft/choose-operator/issues/24) #24
  * [Create data structure for debug and further testing.](https://github.com/UkrSoft/choose-operator/issues/28) #28
  * [Improve usability of fields in admin panel](https://github.com/UkrSoft/choose-operator/issues/5) #5
