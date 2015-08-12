@@ -6,4 +6,4 @@
 * [Support](https://github.com/UkrSoft/choose-operator/wiki/Details-on-the-milestones#support)
 
 ***
-* [Used software](https://github.com/UkrSoft/choose-operator/wiki)
+* [Used software](https://github.com/UkrSoft/choose-operator/wiki/Used-software)
