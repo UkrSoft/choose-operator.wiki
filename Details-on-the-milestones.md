@@ -24,8 +24,10 @@
 ***
 
 <h3>Testing</h3>
-* [Add all testing-related issues and milestones (if necessary) to our project](https://github.com/UkrSoft/choose-operator/issues/23) bug#23
-
+* Dev testing before commit - before each commit - verify local app is operating well, makemigrations/migrate are working ok
+* Integration testing after merging to dev branch - on every merge - 
+* Manual functional testing - every time after merge to master
+* Automated functional testing - after every commit - JMeter, WebDriver-based tests to verify solution integrity
 ***
 
 <h3>Deployment</h3>
