@@ -31,8 +31,11 @@
 <h3>Deployment</h3>
 * [Think about new hosting for our site](https://github.com/UkrSoft/choose-operator/issues/18) bug#18
 * [Rollout site on new hosting](https://github.com/UkrSoft/choose-operator/issues/22) bug#22
+* [Put keywords on mock page of our site](https://github.com/UkrSoft/choose-operator/issues/45) bug#45
+* [Make better layout for the mock page](https://github.com/UkrSoft/choose-operator/issues/46) bug#46
+* Site address will be: http://boo.in.ua
 
 ***
 
 <h3>Support</h3>
-* *Still TBD*
+* [[Support] Check / update of data on operator site](https://github.com/UkrSoft/choose-operator/issues/43) bug#43
