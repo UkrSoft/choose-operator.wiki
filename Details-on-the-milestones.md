@@ -24,6 +24,7 @@
 ***
 
 <h3>Testing</h3>
+* [Use Cases - Initial](https://github.com/UkrSoft/choose-operator/wiki/Use-Cases)
 * Dev testing before commit - before each commit - verify local app is operating well, makemigrations/migrate are working ok
 * Integration testing after merging to dev branch - on every merge - 
 * Manual functional testing - every time after merge to master
