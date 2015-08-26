@@ -26,6 +26,8 @@ What is used? (In order of installation)
 **VCS Merge tool**:
 * Tortoise Merge - 1.8.11 - http://tortoisesvn.net/downloads.html
 
+**Localization-helping tool**:
+* Poedit - 1.8.4 - https://poedit.net/
 **Python modules**:
 * Django - 1.8.2 - https://www.djangoproject.com/download/
 * MySQLClient - 1.3.6 - https://pypi.python.org/pypi/mysqlclient
