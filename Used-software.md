@@ -1,8 +1,8 @@
 Our application is aimed to help people choose best mobile operator for their needs.
 
-What is used? (In order of installation)
+All requirements are now auto-installed through use of **requirements.txt** file. It is presented under the **install** directory of the [current repo](https://github.com/UkrSoft/choose-operator).
 
-P.S. All requirements are now autoinstalled through use of **requirements.txt** file. It is presented under the **install** directory of the [current repo](https://github.com/UkrSoft/choose-operator).
+What is used? (In order of installation)
 
 **App language**:
 * Python - 3.4.3 - https://www.python.org/downloads/
