@@ -26,8 +26,12 @@ What is used? (In order of installation)
 **VCS Merge tool**:
 * Tortoise Merge - 1.8.11 - http://tortoisesvn.net/downloads.html
 
-**Localization-helping tool**:
+**Localization-editor tool**:
 * Poedit - 1.8.4 - https://poedit.net/
+
+**Localization modules**:
+* GNU Gettext Utils - 0.19.4 - http://www.gnu.org/software/gettext/ 
+(take compiled version for WIN here: http://mlocati.github.io/gettext-iconv-windows/)
 
 **Python modules**:
 * Django - 1.8.2 - https://www.djangoproject.com/download/
