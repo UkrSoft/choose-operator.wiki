@@ -2,6 +2,8 @@ Our application is aimed to help people choose best mobile operator for their ne
 
 What is used? (In order of installation)
 
+P.S. All requirements are now autoinstalled through use of **requirements.txt** file. It is presented under the **install** directory of the [current repo](https://github.com/UkrSoft/choose-operator).
+
 **App language**:
 * Python - 3.4.3 - https://www.python.org/downloads/
 
@@ -27,12 +29,6 @@ What is used? (In order of installation)
 **Python modules**:
 * Django - 1.8.2 - https://www.djangoproject.com/download/
 * MySQLClient - 1.3.6 - https://pypi.python.org/pypi/mysqlclient
-* easy_install - 18.1 - https://pypi.python.org/pypi/setuptools
-
-To install start PowerShell and type following `(Invoke-WebRequest https://bootstrap.pypa.io/ez_setup.py).Content | python -`
 
 **Django modules**:
 * admin-tools - 0.6.0 - https://django-admin-tools.readthedocs.org/en/latest/installation.html
-   
-To install start cmd and type following
-   `python -m easy_install -Z django-admin-tools`
