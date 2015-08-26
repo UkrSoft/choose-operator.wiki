@@ -28,6 +28,7 @@ What is used? (In order of installation)
 
 **Localization-helping tool**:
 * Poedit - 1.8.4 - https://poedit.net/
+
 **Python modules**:
 * Django - 1.8.2 - https://www.djangoproject.com/download/
 * MySQLClient - 1.3.6 - https://pypi.python.org/pypi/mysqlclient
